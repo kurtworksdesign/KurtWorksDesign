@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | KurtWorksDesign</title>
+    
+    <meta name="description" content="Get in touch with KurtWorksDesign for project inquiries, collaboration opportunities, and questions about functional digital systems and web development.">
+    <!-- OPEN GRAPH META TAGS -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact | KurtWorksDesign">
+    <meta property="og:description" content="Contact KurtWorksDesign for project inquiries, collaboration opportunities, and questions about digital solutions.">
+    <meta property="og:image" content="assets/images/kw-logo.webp">
+    <meta property="og:site_name" content="KurtWorksDesign">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <link rel="icon" type="image/webp" href="assets/images/kw-logo.webp">
+</head>
+<body>
+
+    <!-- NAVIGATION -->     
+    <header class="navbar">
+        <div class="container">
+    
+            <a href="index.html" class="logo">
+                <img src="assets/images/kw-logo.webp"
+                     alt="KurtWorksDesign Logo"
+                     class="navbar-logo">
+                KurtWorks<span>Design</span>
+            </a>
+    
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+    
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+    
+        </div>
+
+    </header>
+
+    <!-- CONTACT HEADER -->
+    <section class="page-header">
+        <div class="container">
+            <span class="section-label">LET'S CONNECT</span>
+            <h1>Get In <span>Touch</span></h1>
+            <p>
+                Have questions, project ideas, or opportunities?
+                I'd be happy to hear from you.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <section class="contact-page-section">
+        <div class="container">
+
+            <div class="contact-page-grid">
+
+                <div class="contact-information">
+                    <span class="section-label">CONTACT INFORMATION</span>
+
+                    <h2>Let's Start a Conversation.</h2>
+
+                    <p>
+                        Whether you have a project in mind,
+                        want to collaborate, or simply want to connect,
+                        feel free to reach out.
+                    </p>
+
+                    <div class="contact-information-card">
+                        <div class="contact-icon">
+                            <img src="https://cdn.simpleicons.org/gmail/ffffff"
+                                 alt="Gmail"
+                                 width="22"
+                                 height="22">
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <a href="mailto:kurtworksdesign@gmail.com">
+                                kurtworksdesign@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-information-card">
+                        <div class="contact-icon">
+                            <img src="https://cdn.simpleicons.org/github/ffffff"
+                                 alt="GitHub"
+                                 width="22"
+                                 height="22">
+                        </div>
+                        <div>
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/kurtworksdesign" 
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                github.com/kurtworksdesign
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-information-card">
+                        <div class="contact-icon">
+                            <img src="https://cdn.simpleicons.org/facebook/ffffff"
+                                 alt="Facebook"
+                                 width="22"
+                                 height="22">
+                        </div>
+                        <div>
+                            <h3>Facebook</h3>
+                            <a href="https://www.facebook.com/share/1CPPF8rmaA/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Facebook Profile
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-information-card">
+                        <div class="contact-icon">
+                            <img src="assets/images/kw-logo.webp"
+                                 alt="KurtWorksDesign Logo"
+                                 width="35"
+                                 height="35">
+                        </div>
+                        <div>
+                            <h3>Portfolio</h3>
+                            <p>KurtWorksDesign</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form-card">
+
+                    <h2>Send a Message</h2>
+                    <p>Fill out the fields below.</p>
+
+                    <form id="contactForm">
+                    <input
+                        type="text"
+                        id="website"
+                        name="website"
+                        autocomplete="off"
+                        tabindex="-1"
+                        aria-hidden="true"
+                        style="display: none;"
+                    >
+
+                        <label for="name">Your Name</label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="from_name"
+                                placeholder="Enter your name"
+                                required
+                            >
+                            
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="from_email"
+                                placeholder="Enter your email"
+                                required
+                            >
+                            
+                            <label for="subject">Subject</label>
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                placeholder="Enter message subject"
+                                required
+                            >
+                            
+                            <label for="message">Message</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Write your message here..."
+                                required
+                            ></textarea>
+
+                        <button type="submit" class="btn-primary">
+                            Send Message →
+                        </button>
+
+                        <p id="formNotice" class="form-notice">
+                            Your message will be sent directly to our email.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/kw-logo.webp"
+                     alt="KurtWorksDesign Logo"
+                     class="navbar-logo">
+                KurtWorks<span>Design</span>
+            </a>
+
+            <p>Turning Ideas into Functional Systems.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 KurtWorksDesign. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <button class="back-to-top" id="backToTop"
+            aria-label="Back to top"
+            title="Back to top">
+        &#8593;
+    </button>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
